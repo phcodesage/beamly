@@ -280,3 +280,23 @@ a:focus-visible .arrow-icon[data-direction="up-right"] {
     transform: none;
   }
 }
+
+/* Project theme */
+
+:root { --ink:#000; --paper:#FFE600; --teal:#FF007A; --teal-dark:#000; --teal-soft:#00F0FF; --orange:#FF007A; --amber:#00F0FF; --cyan:#FF007A; --muted:#111; --line:#000; --surface:#fff; --shadow:8px 8px 0 #000; }
+body { font-family:"Inter", system-ui, sans-serif; }
+h1, h2, h3, .brand, .step b, .eyebrow, .fact-label { font-family:"Outfit", system-ui, sans-serif; text-transform:uppercase; letter-spacing:-.02em; font-weight:900; }
+.hero { background:#fff; color:#000; border:3px solid #000; border-radius:0; box-shadow:8px 8px 0 #000; }
+.hero .lead { color:#000; } .hero .eyebrow { color:#FF007A; }
+.hero h1 em { color:#000; background:#00F0FF; padding:0 .12em; box-shadow:4px 4px 0 #000; }
+.button { border:3px solid #000; border-radius:0; background:#FF007A; color:#fff; box-shadow:4px 4px 0 #000; font-weight:800; text-transform:uppercase; }
+.button:hover { background:#FF007A; transform:translate(-2px,-2px); box-shadow:6px 6px 0 #000; }
+.button.secondary { background:#fff; color:#000; border-color:#000; } .button.secondary:hover { background:#00FF66; color:#000; border-color:#000; }
+.fact, .panel, .step, .project-preview, .cta { border:3px solid #000 !important; border-radius:0; box-shadow:6px 6px 0 #000; }
+.project-preview img { border-radius:0; border:3px solid #000; }
+.panel h2 { color:#000; } .content p, .content li { color:#111; }
+.step-num { background:#00FF66; color:#000; border:3px solid #000; border-radius:0; }
+.cta { background:#00F0FF; } .cta .button { background:#FF007A; border-color:#000; color:#fff; }
+.code { background:#000; border-radius:0; color:#00FF66; }
+.brand-avatar { border-radius:0; box-shadow:3px 3px 0 #000; border:2px solid #000; }
+.back, .footer, .footer a, a { color:#000; }
